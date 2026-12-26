@@ -8,7 +8,7 @@ A free, open source, cat-themed stereo bus compressor (VST3, Linux first), made 
 <p align="center"><sub>Screenshot of the compiled plugin window, rendered offscreen by tools/snapshot.cpp.</sub></p>
 
 ## Status
-Version 0.1.0 is a test build (pre-release). The VST3 plugin is built from the approved design mockup (`docs/mockup/`), which stays in the repo as the reference. See [ROADMAP.md](ROADMAP.md) for what is verified and what is not.
+The VST3 plugin is built from the approved design mockup (`docs/mockup/`), which stays in the repo as the reference. See [ROADMAP.md](ROADMAP.md) for what is verified and what is not.
 
 ## Download
 Get the latest zip from the [Releases page](https://github.com/SpeakingColors/apurrr2500/releases): installers for Windows (.exe) and macOS (.pkg), a Flatpak extension and a plain .vst3 tarball for Linux, a PDF manual, INSTALL.txt and SHA256SUMS. Everything works offline.

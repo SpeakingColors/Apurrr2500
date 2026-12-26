@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.22)
 # The release workflow rewrites the version on the next line from the tag, so menu, installer and release agree.
-project(Apurrr2500 VERSION 0.1.3 LANGUAGES C CXX)
+project(Apurrr2500 VERSION 0.1.4 LANGUAGES C CXX)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_POSITION_INDEPENDENT_CODE ON)
@@ -38,6 +38,7 @@ if(APURR_BUILD_PLUGIN)
     set_target_properties(ApurrAssets PROPERTIES POSITION_INDEPENDENT_CODE ON)
 
     juce_add_plugin(Apurrr2500
+    ICON_BIG "${CMAKE_CURRENT_SOURCE_DIR}/packaging/icon/apurrr2500-512.png" ICON_SMALL "${CMAKE_CURRENT_SOURCE_DIR}/packaging/icon/apurrr2500-256.png"
         COMPANY_NAME "Studio 87"
         PLUGIN_MANUFACTURER_CODE Stu8
         PLUGIN_CODE Apur

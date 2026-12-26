@@ -16,7 +16,7 @@ public:
     void openDialogForTesting (const juce::String& name); // used by tools/snapshot.cpp
     void tickForTesting();                                // one display refresh, used by tools/snapshot.cpp
 
-    static constexpr int kW = 1360, kH = 616;
+    static constexpr int kW = 1360, kH = 590;
 
 private:
     ApurrrProcessor& proc;

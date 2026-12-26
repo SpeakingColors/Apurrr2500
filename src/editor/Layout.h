@@ -9,7 +9,7 @@ struct Cv { Rc r; const char* tip; int w, h; };
 struct Chip { Rc r; const char* t; const char* tip; };
 struct Seg { Rc r; const char* t; const char* tip; int lc; Rc tr; Rc dot; float fs; };
 struct Knob { const char* id; const char* name; Txt label; Rc knob; Rc val; const char* tip; int col; };
-constexpr int W = 1360, H = 616;
+constexpr int W = 1360, H = 590;      // the footer strip of the first mockups (26 px) is left out
 constexpr Rc cheekL = { 0.0f, 0.0f, 52.0f, 616.0f };
 constexpr Rc cheekR = { 1308.0f, 0.0f, 52.0f, 616.0f };
 constexpr Rc hdr = { 52.0f, 0.0f, 1256.0f, 46.0f };

@@ -174,8 +174,8 @@ static int selfTest (const juce::File& fixture)
     // an editor can be made, resized and deleted
     {
         std::unique_ptr<juce::AudioProcessorEditor> ed (b.createEditor());
-        ed->setSize (680, 308);
-        ed->setSize (2040, 924);
+        ed->setSize (680, 295);
+        ed->setSize (2040, 885);
         check (ed->getWidth() == 2040, "editor creates and resizes");
     }
     if (fixture != juce::File()) bad += fixtureTest (fixture);
@@ -205,7 +205,7 @@ int main (int argc, char** argv)
     proc.setSetting (setting::preset, "Drum Bus Glue");
     std::unique_ptr<juce::AudioProcessorEditor> ed (proc.createEditor());
     const double sc = argc > 2 ? juce::String (argv[2]).getDoubleValue() : 1.0;
-    ed->setSize (juce::roundToInt (1360 * sc), juce::roundToInt (616 * sc));
+    ed->setSize (juce::roundToInt (1360 * sc), juce::roundToInt (590 * sc));
     const juce::String dialog = argc > 4 ? juce::String (argv[4]) : juce::String ("none");
     const int frames = argc > 5 ? juce::String (argv[5]).getIntValue() : 90;
     juce::AudioBuffer<float> buf (2, 800);
