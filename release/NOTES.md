@@ -1,5 +1,7 @@
 Apurrr2500 test build (pre-release). A free, open source stereo bus compressor in the style of a classic hardware unit. By Studio 87.
 
+**New in 0.1.3:** on Linux there is now one file to double click, `linux/Apurrr2500-Setup`. It installs the plugin, the app and the manual, also for DAWs from Flathub, without a password. No sound changes.
+
 One zip, everything works offline:
 - Windows installer (.exe) with uninstaller
 - macOS installer (.pkg) with an "Uninstall Apurrr2500" app
